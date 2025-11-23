@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zak Dev — Web Developer</title>
+  <meta name="description" content="Future Frontend developer — I will build fast, responsive landing pages and small business sites." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Zak Dev</h1>
+      <nav class="nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container">
+        <h2 class="hero-title">I'll build fast, responsive landing pages in the future</h2>
+        <p class="hero-sub">Small businesses, creators, and local shops — simple, clear websites that convert.</p>
+        <a class="btn" href="#contact">Get a quick quote</a>
+      </div>
+    </section>
+
+    <section id="work" class="section container">
+      <h3>Selected Work</h3>
+      <div class="projects">
+        <figure class="project">
+          <img src="assets/project1.png" alt="Project 1 screenshot" />
+          <figcaption>Landing page for a podcast</figcaption>
+        </figure>
+        <figure class="project">
+          <img src="assets/project2.jpg" alt="Project 2 screenshot" />
+          <figcaption>Social campaign banners</figcaption>
+        </figure>
+        <figure class="project">
+          <img src="assets/project3.jpg" alt="Project 3 screenshot" />
+          <figcaption>Portfolio site redesign</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h3>About</h3>
+      <p>Future Frontend web developer focused on fast, accessible pages. I use HTML, CSS, and modern JavaScript to deliver clean work quickly.</p>
+    </section>
+
+    <section id="contact" class="section container">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:zak.ux25@gmail.com">zak.ux25@gmail.com</a></p>
+      <p>WhatsApp: <a href="https://wa.me/212600000000">+212 6X XXX XXXX</a></p>
+      <p>Github: <a href="https://github.com/zakDev25/portfolio">Github Portfolio</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Zak Dev — Built with HTML & CSS</p>
+    </div>
+  </footer>
+
+  <script>
+    // Small script: set current year and smooth scrolling for anchor links
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
